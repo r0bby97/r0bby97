@@ -9,7 +9,7 @@ I am currently completing velpTEC's **Web Frontend Framework Specialist** traini
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
 | **Employee Management** | CRUD operations, combined search and filters, validated JSON import/export, browser persistence and dark mode | [Live demo](https://r0bby97.github.io/employee-management/) · [Code & setup](https://github.com/r0bby97/employee-management) |
-| **CodeAcademy Landing Page** | A custom visual interpretation of an Odin Project layout, SVG icons, Flexbox and responsive page sections | [Live demo](https://r0bby97.github.io/coding-academy-landing-page/) · [Code & design credits](https://github.com/r0bby97/coding-academy-landing-page) |
+| **CodeAcademy Landing Page** | A custom visual interpretation of an Odin Project layout, SVG icons, Flexbox and a custom HTML/CSS editor mockup | [Live demo](https://r0bby97.github.io/coding-academy-landing-page/) · [Code & design credits](https://github.com/r0bby97/coding-academy-landing-page) |
 | **Calculator** | Input and application state, keyboard controls, chained arithmetic, contextual percentages and error handling | [Live demo](https://r0bby97.github.io/calculator/) · [Code & examples](https://github.com/r0bby97/calculator) |
 | **Step-Powered Runner** | Unity/C# Android exergame connecting daily steps with playtime, developed for my bachelor's thesis | [Code, thesis & original build](https://github.com/r0bby97/step-powered-runner) |
 | **Cycling Fall Detection** | Java/Android sensor processing and a cancelable alert flow, developed as an academic prototype | [Code & project context](https://github.com/r0bby97/cycling-fall-detection) |
