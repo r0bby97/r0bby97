@@ -30,3 +30,4 @@ A fitness and health blog with search, comments, bookmarks and dark mode.
 | **Calculator** | Keyboard control, chained calculations and error handling | [Demo](https://r0bby97.github.io/calculator/) · [Code](https://github.com/r0bby97/calculator) |
 | **Step-Powered Runner** | Android game in Unity and C#, my bachelor's thesis | [Code & thesis](https://github.com/r0bby97/step-powered-runner) |
 | **Cycling Fall Detection** | Android app in Java that detects falls with sensor data, a bachelor's degree project | [Code](https://github.com/r0bby97/cycling-fall-detection) |
+| **FoodGenius** | Flutter recipe app with nutrition filters and a Firebase backend for sign-in, data and images | [Code & demo video](https://github.com/r0bby97/foodgenius-nutrition-app) |
