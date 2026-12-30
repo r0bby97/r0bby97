@@ -1,24 +1,32 @@
-# Frontend development & interactive applications
+# Hi, I'm Robert 👋
 
-I build web applications with **React, TypeScript and JavaScript** and document what I learn along the way. My projects range from frontend applications to earlier Android and Unity prototypes.
+I'm a frontend developer in training based in **Cologne, Germany**, and I build web applications with **React and TypeScript**.
 
-I am currently completing velpTEC's **Web Frontend Framework Specialist** training. My latest project is a React blog with automated tests, a CI pipeline and a live demo. Angular and Vue.js are part of the wider training roadmap.
+**I'm looking for a junior frontend position and available immediately.** Contact: [robert.lange.8293@googlemail.com](mailto:robert.lange.8293@googlemail.com)
 
-## Selected projects
+## Tech stack
 
-| Project | What it demonstrates | Explore |
+- **Frontend:** React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
+- **Data & state:** TanStack Query, Zustand, React Hook Form, Zod
+- **Testing & tools:** Vitest, Testing Library, Git, GitHub Actions, Docker
+- **Currently learning:** Angular, followed by Vue.js
+
+## Featured project: Reset Blog
+
+A fitness and health blog with search, comments, bookmarks and dark mode.
+
+- 20 automated tests, checked on every pull request
+- Lighthouse score of 100 in all four categories
+- Automatic deployment to GitHub Pages
+
+[Live demo](https://r0bby97.github.io/reset-blog/) · [Code](https://github.com/r0bby97/reset-blog)
+
+## More projects
+
+| Project | What it shows | Links |
 | --- | --- | --- |
-| **Reset Blog** | React and TypeScript blog with search, comments, bookmarks and dark mode, plus automated tests, GitHub Actions and Docker | [Live demo](https://r0bby97.github.io/reset-blog/) · [Code & setup](https://github.com/r0bby97/reset-blog) |
-| **Employee Management** | CRUD operations, combined search and filters, validated JSON import/export, browser persistence and dark mode | [Live demo](https://r0bby97.github.io/employee-management/) · [Code & setup](https://github.com/r0bby97/employee-management) |
-| **CodeAcademy Landing Page** | A custom visual interpretation of an Odin Project layout, SVG icons, Flexbox and a custom HTML/CSS editor mockup | [Live demo](https://r0bby97.github.io/coding-academy-landing-page/) · [Code & design credits](https://github.com/r0bby97/coding-academy-landing-page) |
-| **Calculator** | Input and application state, keyboard controls, chained arithmetic, contextual percentages and error handling | [Live demo](https://r0bby97.github.io/calculator/) · [Code & examples](https://github.com/r0bby97/calculator) |
-| **Step-Powered Runner** | Unity/C# Android exergame connecting daily steps with playtime, developed for my bachelor's thesis | [Code, thesis & original build](https://github.com/r0bby97/step-powered-runner) |
-| **Cycling Fall Detection** | Java/Android sensor processing and a cancelable alert flow, developed as an academic prototype | [Code & project context](https://github.com/r0bby97/cycling-fall-detection) |
-
-## Learning through projects
-
-My frontend work progresses from HTML/CSS exercises to interactive JavaScript applications and a React project with TypeScript. Earlier mobile projects explore device sensors, game mechanics and external services. READMEs explain each project's approach, setup and limitations.
-
-Other projects include [FoodGenius](https://github.com/r0bby97/foodgenius-nutrition-app), a Flutter recipe and nutrition prototype with an original demo recording, and smaller exercises from [The Odin Project](https://www.theodinproject.com/).
-
-Coursework and practice forks are identified as learning material. The projects above are selected examples rather than a list of every exercise.
+| **Employee Management** | Search, filters, validation and JSON import/export in vanilla JavaScript | [Demo](https://r0bby97.github.io/employee-management/) · [Code](https://github.com/r0bby97/employee-management) |
+| **CodeAcademy Landing Page** | Responsive layout with a custom design in HTML and CSS | [Demo](https://r0bby97.github.io/coding-academy-landing-page/) · [Code](https://github.com/r0bby97/coding-academy-landing-page) |
+| **Calculator** | Keyboard control, chained calculations and error handling | [Demo](https://r0bby97.github.io/calculator/) · [Code](https://github.com/r0bby97/calculator) |
+| **Step-Powered Runner** | Android game in Unity and C#, my bachelor's thesis | [Code & thesis](https://github.com/r0bby97/step-powered-runner) |
+| **Cycling Fall Detection** | Android app in Java that detects falls with sensor data, a bachelor's degree project | [Code](https://github.com/r0bby97/cycling-fall-detection) |
